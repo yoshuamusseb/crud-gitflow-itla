@@ -198,3 +198,5 @@ body {
   font-size: 0.85rem;
   margin-top: 30px;
 }
+
+// [hotfix/fix-date-format] Fix timezone parsing and date formatting bugs
