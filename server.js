@@ -57,3 +57,5 @@ app.delete('/api/items/:id', (req, res) => {
 app.listen(PORT, () => {
   console.log(`Servidor CRUD ejecutándose en http://localhost:${PORT}`);
 });
+
+// [feature/payment-api-integration] Integrate recurring subscription payment gateway endpoints
