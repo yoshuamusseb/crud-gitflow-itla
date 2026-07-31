@@ -165,3 +165,5 @@ document.addEventListener('DOMContentLoaded', () => {
 
   loadItems();
 });
+
+// [feature/user-dashboard] Implement user dashboard metric widgets and layout
