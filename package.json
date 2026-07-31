@@ -1,0 +1,16 @@
+{
+  "name": "crud-gitflow-itla",
+  "version": "1.0.0",
+  "description": "Aplicación CRUD de Gestión de Tareas e Integración Git Flow - ITLA Programación III",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["crud", "gitflow", "itla", "express", "javascript"],
+  "author": "Yoshua Pérez Musseb (2022-1031)",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
