@@ -57,3 +57,5 @@ app.delete('/api/items/:id', (req, res) => {
 app.listen(PORT, () => {
   console.log(`Servidor CRUD ejecutándose en http://localhost:${PORT}`);
 });
+
+// [feature/validate-user-input] Implement strict data sanitization and input validation
